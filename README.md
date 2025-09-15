@@ -11,9 +11,7 @@ Work done on it other than the tutorial:-
 - Removed Extra Animations.
 - Made UI Faster.
 - Added a Resume Button (Where you can put a link to your resume).
-- Enhanced Visibility and solved Responsive UI Problems.
-
-This Project is hosted in Netlify : [3D Portfolio](https://portfoliobyompatel.netlify.app/)
+- Enhanced Visibility and solved Responsive UI Problems
 
 ## :star: Give A Star
 
